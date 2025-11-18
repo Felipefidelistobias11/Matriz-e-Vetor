@@ -1,0 +1,14 @@
+C:\Users\user\source\repos\Exemplo10\Exemplo10\bin\Debug\net8.0\Exemplo10.exe
+C:\Users\user\source\repos\Exemplo10\Exemplo10\bin\Debug\net8.0\Exemplo10.deps.json
+C:\Users\user\source\repos\Exemplo10\Exemplo10\bin\Debug\net8.0\Exemplo10.runtimeconfig.json
+C:\Users\user\source\repos\Exemplo10\Exemplo10\bin\Debug\net8.0\Exemplo10.dll
+C:\Users\user\source\repos\Exemplo10\Exemplo10\bin\Debug\net8.0\Exemplo10.pdb
+C:\Users\user\source\repos\Exemplo10\Exemplo10\obj\Debug\net8.0\Exemplo10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\Exemplo10\Exemplo10\obj\Debug\net8.0\Exemplo10.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\Exemplo10\Exemplo10\obj\Debug\net8.0\Exemplo10.AssemblyInfo.cs
+C:\Users\user\source\repos\Exemplo10\Exemplo10\obj\Debug\net8.0\Exemplo10.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Exemplo10\Exemplo10\obj\Debug\net8.0\Exemplo10.dll
+C:\Users\user\source\repos\Exemplo10\Exemplo10\obj\Debug\net8.0\refint\Exemplo10.dll
+C:\Users\user\source\repos\Exemplo10\Exemplo10\obj\Debug\net8.0\Exemplo10.pdb
+C:\Users\user\source\repos\Exemplo10\Exemplo10\obj\Debug\net8.0\Exemplo10.genruntimeconfig.cache
+C:\Users\user\source\repos\Exemplo10\Exemplo10\obj\Debug\net8.0\ref\Exemplo10.dll

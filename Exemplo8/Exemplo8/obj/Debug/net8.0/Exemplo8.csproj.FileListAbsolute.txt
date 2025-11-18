@@ -1,0 +1,14 @@
+C:\Users\user\source\repos\Exemplo8\Exemplo8\bin\Debug\net8.0\Exemplo8.exe
+C:\Users\user\source\repos\Exemplo8\Exemplo8\bin\Debug\net8.0\Exemplo8.deps.json
+C:\Users\user\source\repos\Exemplo8\Exemplo8\bin\Debug\net8.0\Exemplo8.runtimeconfig.json
+C:\Users\user\source\repos\Exemplo8\Exemplo8\bin\Debug\net8.0\Exemplo8.dll
+C:\Users\user\source\repos\Exemplo8\Exemplo8\bin\Debug\net8.0\Exemplo8.pdb
+C:\Users\user\source\repos\Exemplo8\Exemplo8\obj\Debug\net8.0\Exemplo8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\Exemplo8\Exemplo8\obj\Debug\net8.0\Exemplo8.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\Exemplo8\Exemplo8\obj\Debug\net8.0\Exemplo8.AssemblyInfo.cs
+C:\Users\user\source\repos\Exemplo8\Exemplo8\obj\Debug\net8.0\Exemplo8.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Exemplo8\Exemplo8\obj\Debug\net8.0\Exemplo8.dll
+C:\Users\user\source\repos\Exemplo8\Exemplo8\obj\Debug\net8.0\refint\Exemplo8.dll
+C:\Users\user\source\repos\Exemplo8\Exemplo8\obj\Debug\net8.0\Exemplo8.pdb
+C:\Users\user\source\repos\Exemplo8\Exemplo8\obj\Debug\net8.0\Exemplo8.genruntimeconfig.cache
+C:\Users\user\source\repos\Exemplo8\Exemplo8\obj\Debug\net8.0\ref\Exemplo8.dll

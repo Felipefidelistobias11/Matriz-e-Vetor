@@ -1,0 +1,4 @@
+C:\Users\Caroline\source\repos\Exemplo 11\Exemplo 11\obj\Debug\net10.0\Exemplo 11.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Caroline\source\repos\Exemplo 11\Exemplo 11\obj\Debug\net10.0\Exemplo 11.AssemblyInfoInputs.cache
+C:\Users\Caroline\source\repos\Exemplo 11\Exemplo 11\obj\Debug\net10.0\Exemplo 11.AssemblyInfo.cs
+C:\Users\Caroline\source\repos\Exemplo 11\Exemplo 11\obj\Debug\net10.0\Exemplo 11.csproj.CoreCompileInputs.cache
